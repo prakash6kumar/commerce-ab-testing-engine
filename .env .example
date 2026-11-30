@@ -1,0 +1,5 @@
+PGHOST=localhost
+PGPORT=5432
+PGDATABASE=experimentation
+PGUSER=exp_user
+PGPASSWORD=your_password_here
