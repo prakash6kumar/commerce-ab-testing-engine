@@ -60,3 +60,7 @@ Full write-up: [Executive Decision Memo](reports/decision_memo.md)
    python -m venv .venv
    source .venv/bin/activate
    pip install -r requirements.txt
+
+### Option B: Run with Docker (Recommended)
+```bash
+docker compose up --build
